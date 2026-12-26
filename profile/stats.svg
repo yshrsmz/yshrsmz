@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Yasuhiro SHIMIZU&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 3592, Total Commits  (last year) : 1159, Total PRs: 1061, Total Issues: 2098, Contributed to (last year): 9</desc>
+        <desc id="descId">Total Stars Earned: 3593, Total Commits  (last year) : 1159, Total PRs: 1061, Total Issues: 2098, Contributed to (last year): 9</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 3.6934366837370916;
+        stroke-dashoffset: 3.6931209728949677;
       }
     }
   
